@@ -16,3 +16,10 @@ model Todo {
   text      String
   completed Boolean
 }
+
+model House {
+  id        Int      @id @default(autoincrement())
+  name      String
+  price     Float
+  createdAt DateTime @default(now())
+}
